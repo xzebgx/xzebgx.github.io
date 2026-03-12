@@ -1,0 +1,204 @@
+/* --- RESETEO BÁSICO --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: #0a0a0a; /* Fondo casi negro */
+    color: #ffffff; /* Texto blanco */
+    line-height: 1.6;
+}
+
+/* --- NAVEGACIÓN --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.btn-comprar {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #fff;
+    color: #0a0a0a;
+}
+
+/* --- SECCIÓN HERO --- */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: 70vh;
+}
+
+.hero-texto {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-texto h1 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-texto h1 span {
+    color: #555; /* Le da un toque gris a la palabra "silencio" */
+}
+
+.hero-texto p {
+    color: #a0a0a0;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+.botones {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-principal {
+    background-color: #ffffff;
+    color: #0a0a0a;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.btn-principal:hover {
+    transform: scale(1.05);
+}
+
+.btn-secundario {
+    color: #ffffff;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.btn-secundario:hover {
+    border-color: #ffffff;
+}
+
+.hero-imagen {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-imagen img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* --- CARACTERÍSTICAS --- */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background-color: #111111;
+    padding: 40px 30px;
+    border-radius: 15px;
+    flex: 1; /* Hacemos que todas midan lo mismo */
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-card i {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #888;
+    font-size: 0.95rem;
+}
+
+/* --- RESPONSIVIDAD (MÓVILES) --- */
+/* Esto le dice al navegador: "Si la pantalla mide 900px o menos, cambia estas reglas" */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column; /* Apila el texto arriba y la imagen abajo */
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .hero-texto h1 {
+        font-size: 3rem;
+    }
+
+    .botones {
+        justify-content: center;
+    }
+
+    .hero-imagen {
+        margin-top: 50px;
+        justify-content: center;
+    }
+
+    .features {
+        flex-direction: column; /* Apila las tarjetas de características */
+    }
+}

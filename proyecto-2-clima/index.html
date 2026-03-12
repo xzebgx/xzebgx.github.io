@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App del Clima</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1005/1005141.png">
+</head>
+<body>
+
+    <div class="contenedor-clima">
+        <div class="cabecera-clima">
+            <h2>Clima Local</h2>
+            <button id="btn-ubicacion"><i class="fa-solid fa-location-dot"></i> Usar mi ubicación</button>
+        </div>
+
+        <div id="resultado-clima" class="oculto">
+            <div class="temperatura-principal">
+                <i id="icono-clima" class="fa-solid fa-cloud-sun"></i>
+                <h1 id="temperatura">--°C</h1>
+            </div>
+            <p id="descripcion">Esperando ubicación...</p>
+            
+            <div class="detalles">
+                <div class="detalle">
+                    <i class="fa-solid fa-wind"></i>
+                    <span id="viento">-- km/h</span>
+                </div>
+            </div>
+        </div>
+        
+        <p id="mensaje-error" class="error oculto">No se pudo obtener la ubicación.</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

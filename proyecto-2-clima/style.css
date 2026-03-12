@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    /* Fondo con degradado moderno */
+    background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Efecto Glassmorphism (Cristal) */
+.contenedor-clima {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 40px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.cabecera-clima h2 {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+button {
+    background: #ffffff;
+    color: #0072ff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    margin-bottom: 30px;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #f0f0f0;
+}
+
+.temperatura-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.temperatura-principal i {
+    font-size: 5rem;
+    color: #fff;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+}
+
+.temperatura-principal h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+#descripcion {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+.detalles {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.detalle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+}
+
+.oculto {
+    display: none;
+}
+
+.error {
+    color: #ff4757;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1005/1005141.png">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Mi Portafolio.</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       <section id="inicio" class="hero">
+    <h1 class="animar-entrada">Hola, soy Sebastian</h1>
+    <p class="animar-entrada retraso-1">Soy <span class="texto-animado"></span></p>
+    <a href="#proyectos" class="btn-principal animar-entrada retraso-2"><i class="fa-solid fa-briefcase"></i> Ver mis trabajos</a>
+</section>
+<section id="stack" class="stack-section">
+    <h2>Tecnologías que manejo</h2>
+    <div class="stack-grid">
+        <div class="stack-item">
+            <i class="fa-brands fa-html5" style="color: #e34f26;"></i>
+            <span>HTML5</span>
+        </div>
+        <div class="stack-item">
+            <i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i>
+            <span>CSS3</span>
+        </div>
+        <div class="stack-item">
+            <i class="fa-brands fa-js" style="color: #f7df1e;"></i>
+            <span>JavaScript</span>
+        </div>
+        <div class="stack-item">
+            <i class="fa-brands fa-react" style="color: #61dafb;"></i>
+            <span>React</span>
+        </div>
+        <div class="stack-item">
+            <i class="fa-brands fa-github" style="color: #333;"></i>
+            <span>GitHub</span>
+        </div>
+    </div>
+</section>
+
+        <section id="sobre-mi">
+    <h2>Sobre Mí</h2>
+    <div class="contenedor-sobre-mi">
+        <div class="texto-sobre-mi">
+            <h3>¡Hola! Soy un apasionado por el desarrollo web</h3>
+            <p>Me encanta transformar ideas en experiencias digitales que sean rápidas, accesibles y visualmente atractivas. Mi enfoque principal es el Front-end, donde doy vida a los diseños utilizando código limpio y eficiente.</p>
+            <p>Cuando no estoy programando, me gusta aprender sobre nuevas tecnologías de la industria, mejorar mis habilidades de diseño UI/UX y buscar soluciones creativas a problemas complejos.</p>
+            <div class="skills-rapidas">
+    <span><i class="fa-brands fa-html5" style="color: #e34f26;"></i> HTML5</span>
+    <span><i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i> CSS3</span>
+    <span><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript</span>
+    <span><i class="fa-brands fa-github"></i> Git & GitHub</span>
+</div>
+        </div>
+        
+        <div class="imagen-sobre-mi">
+            <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?w=500&q=80" alt="Mi espacio de trabajo">
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Hablemos</h2>
+    <p class="subtitulo-contacto">¿Tienes un proyecto en mente o una oportunidad laboral? ¡Envíame un mensaje!</p>
+    
+    <div class="contenedor-contacto">
+        <form class="formulario-contacto">
+            <div class="grupo-input">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+            </div>
+            
+            <div class="grupo-input">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" placeholder="juan@ejemplo.com" required>
+            </div>
+            
+            <div class="grupo-input">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-principal btn-formulario"><i class="fa-regular fa-paper-plane"></i> Enviar Mensaje</button>
+        </form>
+    </div>
+</section>
+
+        <section id="proyectos">
+    <h2>Mis Proyectos</h2>
+    <div class="grid-proyectos">
+        
+        <div class="tarjeta-proyecto">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80" alt="Landing Page Audífonos">
+            <div class="contenido-tarjeta">
+                <h3>Landing Page de Producto</h3>
+                <p>Diseño web responsivo para unos audífonos de alta gama. Enfoque en UI/UX, Flexbox y animaciones suaves.</p>
+                <div class="tecnologias">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                </div>
+                <div class="enlaces-proyecto">
+    <a href="#" class="btn-secundario"><i class="fa-brands fa-github"></i> Código</a>
+    <a href="proyecto-1-landing/index.html" target="_blank" class="btn-principal"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+</div>
+            </div>
+        </div>
+
+        <div class="tarjeta-proyecto">
+            <img src="https://images.unsplash.com/photo-1592210454359-9043f067919b?w=500&q=80" alt="App del Clima">
+            <div class="contenido-tarjeta">
+                <h3>Aplicación del Clima</h3>
+                <p>Web app asíncrona que consume la API de OpenWeather para mostrar el pronóstico en tiempo real según la ubicación.</p>
+                <div class="tecnologias">
+                    <span>JavaScript</span>
+                    <span>API REST</span>
+                </div>
+                <div class="enlaces-proyecto">
+    <a href="#" class="btn-secundario"><i class="fa-brands fa-github"></i> Código</a>
+    <a href="proyecto-2-clima/index.html" target="_blank" class="btn-principal"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+</div>
+            </div>
+        </div>
+
+        <div class="tarjeta-proyecto">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=500&q=80" alt="Gestor de Tareas">
+            <div class="contenido-tarjeta">
+                <h3>Gestor de Tareas (CRUD)</h3>
+                <p>Aplicación para organizar el día a día. Permite crear, editar y eliminar tareas, guardando los datos en el LocalStorage.</p>
+                <div class="tecnologias">
+                    <span>JS Vanilla</span>
+                    <span>DOM</span>
+                </div>
+                <div class="enlaces-proyecto">
+    <a href="#" class="btn-secundario"><i class="fa-brands fa-github"></i> Código</a>
+    <a href="proyecto-3-tareas/index.html" target="_blank" class="btn-principal"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <section id="contacto">
+            <h2>Hablemos</h2>
+            <p>¿Tienes un proyecto en mente o una oferta laboral? Escríbeme.</p>
+            <a href="mailto:tu-correo@email.com">sebastiangiraldogil155@gmail.com</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sebastian Giraldo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+/* 1. RESETEO BÁSICO Y FUENTES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Activa el desplazamiento suave cuando haces clic en el menú */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background-color: #f8f9fa; /* Un gris muy claro y elegante */
+    color: #333333; /* Texto oscuro para que sea fácil de leer */
+    line-height: 1.6;
+}
+
+/* 2. EL MENÚ DE NAVEGACIÓN (HEADER) */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky; /* Hace que el menú se quede fijo arriba al hacer scroll */
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el menú */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #007bff; /* Azul profesional */
+}
+
+.nav-links {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex;
+    gap: 30px; /* Espacio entre los enlaces */
+}
+
+.nav-links a {
+    text-decoration: none; /* Quita la línea debajo de los enlaces */
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #007bff; /* Cambia a azul al pasar el cursor */
+}
+
+/* 3. ESTILOS GENERALES DE LAS SECCIONES */
+section {
+    min-height: 100vh; /* Cada sección ocupa toda la altura de la pantalla */
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* 4. SECCIÓN PRINCIPAL (HERO) MEJORADA */
+.hero {
+    /* Creamos un degradado suave en lugar de un color sólido */
+    background: linear-gradient(135deg, #f8f9fa 0%, #e2eafc 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Agregamos una "luz" decorativa azul difuminada en el fondo */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0, 123, 255, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+/* Agregamos otra "luz" decorativa en la esquina inferior izquierda */
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    left: -5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(0, 123, 255, 0.05) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+/* Aseguramos que el texto y el botón queden por encima de las luces */
+.hero h1, .hero p, .hero .btn-principal {
+    position: relative;
+    z-index: 1;
+}
+
+/* Hacemos el título un poco más impactante */
+.hero h1 {
+    font-size: 4.5rem;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    letter-spacing: -1px; /* Junta un poco las letras para un look más moderno */
+}
+
+/* 5. BOTONES */
+.btn-principal {
+    display: inline-block;
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 12px 30px;
+    border-radius: 30px; /* Bordes redondeados */
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-principal:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px); /* Efecto de saltito hacia arriba */
+}
+
+/* 6. CUADRÍCULA DE PROYECTOS (PREPARACIÓN) */
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 40px;
+}
+
+/* 7. PIE DE PÁGINA */
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+/* --- ESTILOS DE LAS TARJETAS DE PROYECTOS --- */
+.tarjeta-proyecto {
+    background-color: #ffffff;
+    border-radius: 15px; /* Bordes redondeados */
+    overflow: hidden; /* Evita que la imagen se salga de los bordes */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08); /* Sombra suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left; /* Alineamos el texto a la izquierda */
+}
+
+/* Efecto al pasar el cursor (Hover) */
+.tarjeta-proyecto:hover {
+    transform: translateY(-10px); /* Levanta la tarjeta */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15); /* Sombra más fuerte */
+}
+
+.tarjeta-proyecto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Recorta la imagen para que encaje perfecto sin deformarse */
+}
+
+.contenido-tarjeta {
+    padding: 25px;
+}
+
+.contenido-tarjeta h3 {
+    font-size: 1.4rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.contenido-tarjeta p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Etiquetas de tecnologías (Píldoras) */
+.tecnologias {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* Si hay muchas etiquetas, bajan a la siguiente línea */
+    margin-bottom: 25px;
+}
+
+.tecnologias span {
+    background-color: #e2e8f0;
+    color: #475569;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Contenedor de los botones */
+.enlaces-proyecto {
+    display: flex;
+    gap: 15px;
+}
+
+/* Botón secundario (Transparente con borde) */
+.btn-secundario {
+    display: inline-block;
+    background-color: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+/* Ajuste de tamaño para el botón principal dentro de la tarjeta */
+.contenido-tarjeta .btn-principal {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    border: 2px solid transparent;
+}
+/* --- ESTILOS: SOBRE MÍ --- */
+.contenedor-sobre-mi {
+    display: flex;
+    flex-wrap: wrap; /* Permite que se apilen en pantallas pequeñas */
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1000px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.texto-sobre-mi {
+    flex: 1; /* Toma el espacio disponible */
+    min-width: 300px;
+}
+
+.texto-sobre-mi h3 {
+    font-size: 1.5rem;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.texto-sobre-mi p {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.skills-rapidas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skills-rapidas span {
+    background-color: #f1f5f9;
+    color: #334155;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid #e2e8f0;
+}
+
+.imagen-sobre-mi {
+    flex: 1;
+    min-width: 300px;
+}
+
+.imagen-sobre-mi img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- ESTILOS: CONTACTO --- */
+.subtitulo-contacto {
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.contenedor-contacto {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.grupo-input label {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.grupo-input input,
+.grupo-input textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit; /* Usa la misma fuente de la página */
+    transition: border-color 0.3s ease;
+}
+
+/* Efecto cuando el usuario está escribiendo */
+.grupo-input input:focus,
+.grupo-input textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.btn-formulario {
+    width: 100%; /* Botón de ancho completo */
+    margin-top: 10px;
+    cursor: pointer;
+    border: none;
+}
+/* --- MAGIA: ANIMACIONES DE ENTRADA --- */
+
+/* Esta es la clase que le pondremos a lo que queramos animar */
+.animar-entrada {
+    opacity: 0; /* Empieza invisible */
+    transform: translateY(30px); /* Empieza un poco más abajo */
+    animation: aparecer 1s ease-out forwards; /* Llama a la animación de abajo */
+}
+
+/* Retrasos para que no aparezca todo al mismo tiempo */
+.retraso-1 { animation-delay: 0.2s; }
+.retraso-2 { animation-delay: 0.4s; }
+.retraso-3 { animation-delay: 0.6s; }
+
+/* Las instrucciones de la animación */
+@keyframes aparecer {
+    to {
+        opacity: 1; /* Se vuelve totalmente visible */
+        transform: translateY(0); /* Sube a su posición original */
+    }
+}
+
+/* Espaciado para los íconos dentro de los botones/etiquetas */
+i {
+    margin-right: 8px;
+}
+/* --- ESTILOS DEL STACK TECNOLÓGICO --- */
+.stack-section {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    border-top: 1px solid #eaeaea;
+    border-bottom: 1px solid #eaeaea;
+    min-height: auto; /* Para que no ocupe toda la pantalla */
+}
+
+.stack-section h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.stack-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.stack-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s;
+}
+
+.stack-item:hover {
+    transform: translateY(-10px);
+}
+
+.stack-item i {
+    font-size: 4rem; /* Íconos bien grandes para llenar espacio */
+    margin: 0;
+}
+
+.stack-item span {
+    font-weight: 600;
+    color: #555;
+}
+
+/* --- ESTILO DEL CURSOR PARA EL TEXTO ANIMADO --- */
+.texto-animado {
+    color: #007bff;
+    font-weight: bold;
+    border-right: 2px solid #007bff;
+    padding-right: 5px;
+    animation: parpadeo-cursor 0.8s infinite;
+}
+
+@keyframes parpadeo-cursor {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #007bff; }
+}
